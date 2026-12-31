@@ -16,8 +16,8 @@
 <td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-price-widget/blob/main/README.fa.md"><img src="images/app-price-widget.webp" alt="ویجت قیمت"></a><br><a href="https://github.com/VernaTeam/verna-price-widget/blob/main/README.fa.md"><b>ویجت قیمت</b></a><br>قیمت لحظه‌ای دلار، طلا، سکه و رمزارز به تومان<br><sub>Python، ویندوز</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-battery-pro/blob/main/README.fa.md"><img src="images/app-battery-pro.webp" alt="باتری پرو"></a><br><a href="https://github.com/VernaTeam/verna-battery-pro/blob/main/README.fa.md"><b>باتری پرو</b></a><br>سلامت و تاریخچهٔ باتری لپ‌تاپ، با ویجت زنده<br><sub>C#، ویندوز</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-cleaner/blob/main/README.fa.md"><img src="images/app-cleaner.webp" alt="ورنا کلینر"></a><br><a href="https://github.com/VernaTeam/verna-cleaner/blob/main/README.fa.md"><b>ورنا کلینر</b></a><br>پاک‌سازی دیسک، با نمایش فایل‌ها پیش از حذف<br><sub>C#، ویندوز</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-battery-pro/blob/main/README.fa.md"><img src="images/app-battery-pro.webp" alt="باتری پرو"></a><br><a href="https://github.com/VernaTeam/verna-battery-pro/blob/main/README.fa.md"><b>باتری پرو</b></a><br>سلامت و تاریخچهٔ باتری لپ‌تاپ، با ویجت زنده<br><sub>C#&lrm;، ویندوز</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-cleaner/blob/main/README.fa.md"><img src="images/app-cleaner.webp" alt="ورنا کلینر"></a><br><a href="https://github.com/VernaTeam/verna-cleaner/blob/main/README.fa.md"><b>ورنا کلینر</b></a><br>پاک‌سازی دیسک، با نمایش فایل‌ها پیش از حذف<br><sub>C#&lrm;، ویندوز</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-duplicate-cleaner/blob/main/README.fa.md"><img src="images/app-duplicate-cleaner.webp" alt="حذف فایل تکراری"></a><br><a href="https://github.com/VernaTeam/verna-duplicate-cleaner/blob/main/README.fa.md"><b>حذف فایل تکراری</b></a><br>پیدا کردن فایل‌ها و آهنگ‌های تکراری، حتی بدون تگ<br><sub>Python، ویندوز</sub></td>
@@ -47,7 +47,7 @@
 | حوزه | ابزار |
 |---|---|
 | موبایل | Flutter، Dart، Kotlin |
-| دسکتاپ | C#، .NET، WPF، Python |
+| دسکتاپ | C#&lrm;، .NET، WPF، Python |
 | وب | JavaScript، HTML، CSS، Three.js |
 | سرور و ربات | Python، SQLite، Nginx، Linux |
 
