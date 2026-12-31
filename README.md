@@ -1,29 +1,52 @@
-## Verna
+**English** · [فارسی](README.fa.md)
 
-Free, open-source apps for Android and Windows.
+# Verna
 
-| App | What it does | Download |
-|---|---|---|
-| **[Verna VPN](https://github.com/VernaTeam/verna-vpn)** | Free public servers, each tested on your own phone before you see it | [Android](https://github.com/VernaTeam/verna-vpn/releases/latest) |
-| **[Price Widget](https://github.com/VernaTeam/verna-price-widget)** | Live dollar, gold, coin and crypto prices in toman, with charts and alerts | [Windows](https://github.com/VernaTeam/verna-price-widget/releases/latest) |
-| **[IP Widget](https://github.com/VernaTeam/verna-ip-widget)** | Your public IP, country and ISP, and whether traffic goes through a VPN | [Windows](https://github.com/VernaTeam/verna-ip-widget/releases/latest) |
-| **[Duplicate Cleaner](https://github.com/VernaTeam/verna-duplicate-cleaner)** | Finds duplicate files and music, even without names or tags | [Windows](https://github.com/VernaTeam/verna-duplicate-cleaner/releases/latest) |
+Apps for Android and Windows, Telegram bots and Persian websites.
 
-Websites and design: [vernadesign.ir](https://vernadesign.ir)
+## Apps
 
-<div dir="rtl">
+Free and open source, except KhoshHesab, which is not released yet.
 
-## ورنا
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-vpn"><img src="images/app-vpn.webp" alt="Verna VPN"></a><br><a href="https://github.com/VernaTeam/verna-vpn"><b>Verna VPN</b></a><br>Free public servers, each tested on your own phone<br><sub>Flutter · Android</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-price-widget"><img src="images/app-price-widget.webp" alt="Price Widget"></a><br><a href="https://github.com/VernaTeam/verna-price-widget"><b>Price Widget</b></a><br>Live dollar, gold, coin and crypto prices in toman<br><sub>Python · Windows</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-battery-pro"><img src="images/app-battery-pro.webp" alt="Battery Pro"></a><br><a href="https://github.com/VernaTeam/verna-battery-pro"><b>Battery Pro</b></a><br>Laptop battery health, history and a live widget<br><sub>C# · Windows</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-cleaner"><img src="images/app-cleaner.webp" alt="Verna Cleaner"></a><br><a href="https://github.com/VernaTeam/verna-cleaner"><b>Verna Cleaner</b></a><br>Disk cleaner that shows every file before removing it<br><sub>C# · Windows</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-duplicate-cleaner"><img src="images/app-duplicate-cleaner.webp" alt="Duplicate Cleaner"></a><br><a href="https://github.com/VernaTeam/verna-duplicate-cleaner"><b>Duplicate Cleaner</b></a><br>Finds duplicate files and music, even without tags<br><sub>Python · Windows</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-ip-widget"><img src="images/app-ip-widget.webp" alt="IP Widget"></a><br><a href="https://github.com/VernaTeam/verna-ip-widget"><b>IP Widget</b></a><br>Your public IP, and whether traffic goes through a VPN<br><sub>Python · Windows</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/VernaTeam/verna-ssh-bot"><img src="images/app-ssh-bot.webp" alt="SSH Bot"></a><br><a href="https://github.com/VernaTeam/verna-ssh-bot"><b>SSH Bot</b></a><br>Manage Linux servers from a private Telegram chat<br><sub>Python · Telegram</sub></td>
+<td width="50%" valign="top"><img src="images/app-khoshhesab.webp" alt="KhoshHesab"><br><b>KhoshHesab</b><br>Offline reminders for loans, cheques, bills and debts<br><sub>Flutter · Android · coming soon</sub></td>
+</tr>
+</table>
 
-برنامه‌های رایگان و متن‌باز برای اندروید و ویندوز.
+## Websites
 
-| برنامه | کاربرد | دانلود |
-|---|---|---|
-| **[ورنا وی‌پی‌ان](https://github.com/VernaTeam/verna-vpn/blob/main/README.fa.md)** | سرورهای رایگان و عمومی که پیش از نمایش، روی گوشی خود شما تست می‌شوند | [اندروید](https://github.com/VernaTeam/verna-vpn/releases/latest) |
-| **[ویجت قیمت](https://github.com/VernaTeam/verna-price-widget/blob/main/README.fa.md)** | قیمت لحظه‌ای دلار، طلا، سکه و رمزارز به تومان، با نمودار و هشدار | [ویندوز](https://github.com/VernaTeam/verna-price-widget/releases/latest) |
-| **[ویجت آی‌پی](https://github.com/VernaTeam/verna-ip-widget/blob/main/README.fa.md)** | آی‌پی، کشور و سرویس‌دهندهٔ اینترنت، و اینکه ترافیک از VPN رد می‌شود یا نه | [ویندوز](https://github.com/VernaTeam/verna-ip-widget/releases/latest) |
-| **[حذف فایل تکراری](https://github.com/VernaTeam/verna-duplicate-cleaner/blob/main/README.fa.md)** | پیدا کردن فایل‌ها و آهنگ‌های تکراری، حتی بدون نام و تگ | [ویندوز](https://github.com/VernaTeam/verna-duplicate-cleaner/releases/latest) |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://vernadesign.ir"><img src="images/web-verna-design.webp" alt="Verna Design"></a><br><a href="https://vernadesign.ir"><b>Verna Design</b></a><br>Web design studio, with a 3D front page</td>
+<td width="50%" valign="top"><a href="https://gilaneh-restaurant.ir"><img src="images/web-gilaneh.webp" alt="Gilaneh Restaurant"></a><br><a href="https://gilaneh-restaurant.ir"><b>Gilaneh Restaurant</b></a><br>Menu, ordering and table booking</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://micronabzarsanat.ir"><img src="images/web-micron.webp" alt="Micron Abzar Sanat"></a><br><a href="https://micronabzarsanat.ir"><b>Micron Abzar Sanat</b></a><br>Cutting tool shop with custom orders</td>
+<td width="50%" valign="top"><a href="https://mikaku.ir"><img src="images/web-mikaku.webp" alt="Mikaku"></a><br><a href="https://mikaku.ir"><b>Mikaku</b></a><br>A short quiz that finds your coffee blend</td>
+</tr>
+</table>
 
-طراحی سایت: [vernadesign.ir](https://vernadesign.ir)
+## Built with
 
-</div>
+| Area | Tools |
+|---|---|
+| Mobile | Flutter, Dart, Kotlin |
+| Desktop | C#, .NET, WPF, Python |
+| Web | JavaScript, HTML, CSS, Three.js |
+| Servers and bots | Python, SQLite, Nginx, Linux |
+
+Website projects: [vernadesign.ir](https://vernadesign.ir)
